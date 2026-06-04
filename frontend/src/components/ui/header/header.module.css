@@ -1,0 +1,138 @@
+.main__container {
+    background-color: #FFFFFF;
+}
+
+.container {
+    display: flex;
+    max-width: 1848px;
+    margin: 0 auto;
+    justify-content: space-between;
+    padding-top: 25px;
+}
+
+.logo__text {
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 24px;
+}
+
+.span {
+    color: #581adb
+}
+
+.right__lan__reg {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+
+
+.left__btn {
+    border: 1px solid #DDDDDD;
+    background-color: white;
+    border-radius: 30px;
+    font-style: regular;
+    font-weight: 400;
+    font-size: 16px;
+    color: #222222;
+    cursor: pointer;
+
+
+
+    padding-top: 5px;
+    padding-right: 20px;
+    padding-bottom: 5px;
+    padding-left: 16px;
+}
+
+.right__btn {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding-top: 5px;
+    padding-right: 5px;
+    padding-bottom: 5px;
+    padding-left: 16px;
+
+    cursor: pointer;
+    background-color: white;
+    border: 1px solid #DDDDDD;
+    border-radius: 30px;
+
+    font-weight: 400;
+    font-size: 16px;
+
+}
+
+.circle {
+    background-color: #717171;
+    height: 24px;
+    width: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 30px;
+}
+
+.right__container {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.left__container {
+    padding-left: 8px;
+}
+
+.langauge__logo {
+    padding-top: 4.5px;
+}
+
+.adap__span {
+    display: none;
+}
+
+.langauge__logo__a{
+    display: none;
+}
+
+/* display: contents; */
+
+@media screen and (max-width:500px) {
+    .container {
+        max-width: 400px;
+        margin: 0 auto;
+
+    }
+
+    .logo__text {
+        font-weight: 800;
+        font-style: ExtraBold;
+        font-size: 24px;
+        max-width: 167px;
+    }
+
+    .right__lan__reg {
+        display: none;
+    }
+
+    .right__lan__reg__adap {
+        display: contents;
+    }
+
+    .no__adap__span {
+        display: none;
+    }
+
+    .adap__span {
+        display: contents;
+    }
+
+    .right__user {
+        display: flex;
+        gap: 12px;
+    }
+
+}

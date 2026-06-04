@@ -1,0 +1,158 @@
+.searchBar {
+    display: flex;
+    align-items: center;
+    border: 0px;
+    border-radius: 30px;
+    padding: 10px 15px;
+    background-color: white;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    gap: 10px;
+    max-width: 1104px;
+    margin: 0 auto;
+}
+
+.searchSection {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+}
+
+.searchSection input {
+    border: none;
+    outline: none;
+    font-size: 16px;
+    width: 100%;
+}
+
+.infoText {
+    font-size: 16px;
+    color: #333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.divider {
+    width: 1px;
+    height: 30px;
+    background-color: #ccc;
+}
+
+.searchButton {
+    flex-shrink: 0;
+}
+
+.searchButton button {
+    background-color: #5a00cc;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    height: 50px;
+    width: 50px;
+}
+
+.ale {
+    position: relative;
+    top: 5%;
+}
+
+.dropdown {
+    position: absolute;
+    background: white;
+    border: 1px solid #ddd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    padding: 12px 20px;
+    margin-top: 8px;
+    z-index: 10;
+    min-width: 220px;
+}
+
+.dropdownRow {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.dropdownRow:last-child {
+    margin-bottom: 0;
+}
+
+.dropdownLabel {
+    font-size: 16px;
+    color: #333;
+}
+
+.counterButtons {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.counterButton {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    border: 1.5px solid #5a00cc;
+    color: #5a00cc;
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1;
+    background: white;
+    cursor: pointer;
+    user-select: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.mobile {
+    display: none;
+}
+
+.counterValue {
+    min-width: 20px;
+    text-align: center;
+    font-size: 16px;
+    user-select: none;
+}
+
+@media screen and (max-width:500px) {
+    .searchSectionAdap {
+        display: none;
+    }
+
+    .deskstop {
+        display: none;
+    }
+
+    .mobile {
+        display: contents;
+    }
+
+    .searchSection {
+        padding-left: 30px;
+        gap: 20px;
+    }
+
+    .searchBar {
+        max-width: 398px;
+    }
+
+
+
+
+    button::placeholder {
+        font-weight: 400;
+        font-size: 16px;
+        color: #222222;
+    }
+
+
+}

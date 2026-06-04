@@ -1,0 +1,189 @@
+.header {
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 24px;
+    color: #222222;
+
+    margin-top: 23px;
+
+    margin-left: 80px;
+    margin-bottom: 40px;
+}
+
+.header__done {
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 24px;
+}
+
+.span__header__text {
+    color: #581ADB;
+}
+
+.cards__con {
+    max-width: 115px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.container {
+    display: flex;
+    gap: 30px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: center;
+}
+
+.ale {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.title__done {
+    font-weight: 400;
+    font-size: 20px;
+    color: #222222;
+}
+
+.span__puirple__done {
+    font-weight: 600;
+    font-style: SemiBold;
+    color: #581ADB;
+    font-size: 24px;
+
+}
+
+.syb__title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-top: 20px;
+}
+
+.title__done {
+    padding-top: 33px;
+}
+
+.done__text__c {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.done__text__con {
+    display: flex;
+    flex-direction: column;
+    gap: 21px;
+    padding-top: 40px;
+}
+
+.done__con {
+    max-width: 880px;
+    margin: 0 auto;
+
+    border: 1px solid #DDDDDD;
+    border-radius: 13px;
+
+    padding-top: 23px;
+    padding-left: 32px;
+}
+
+.done__con {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.btn__done {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    color: #FFFFFF;
+
+    width: 402px;
+    height: 56px;
+    background-color: #581ADB;
+    border: 0px;
+    border-radius: 60px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+
+.btn__done__con {
+    display: flex;
+    justify-content: center;
+    padding-top: 48px;
+    padding-bottom: 32px;
+}
+
+.nadpis {
+    padding-top: 45px;
+}
+
+.mobile__adap__left {
+    display: none;
+}
+
+@media screen and (max-width:500px) {
+    .main__container {
+        max-width: 500px;
+        overflow-x: hidden;
+    }
+
+    .desktop {
+        display: none;
+    }
+
+    .cards__con {
+        flex-direction: row;
+    }
+
+    .ale {
+        display: flex;
+    }
+
+    .book__hotel__card {
+        display: flex;
+    }
+
+    .book__hotel__card {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .right__side {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .mobile__adap__left {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .left__Side {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .cards__con {
+        flex-direction: row;
+        gap: 12px;
+        max-width: none;
+        width: fit-content;
+    }
+
+    .header{
+        margin-left: 10px;
+    }
+}

@@ -1,0 +1,28 @@
+.main__con{
+    color: #717171;
+}
+
+.privet{
+    min-width: 556px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #DDDDDD;
+    border-bottom: 1px solid #DDDDDD;
+    align-items: center;
+
+}
+
+.ale{
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.main__con{
+    display: flex;
+    justify-content: space-between;
+}
+
+.last{
+    display: flex;
+    flex-direction: column;
+}

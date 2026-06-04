@@ -1,0 +1,21 @@
+.title {
+    font-weight: 700;
+    font-size: 36px;
+    color: #581ADB;
+    font-style: Bold;
+
+}
+
+.phone {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    min-width: 219px;
+    align-items: center;
+}
+

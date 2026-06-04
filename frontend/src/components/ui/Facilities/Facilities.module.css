@@ -1,0 +1,53 @@
+.li {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+}
+
+.img {
+    margin-right: 10px;
+}
+
+.title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.text {
+    position: relative;
+    bottom: 5px;
+    font-weight: 700;
+    font-size: 16px;
+    color: #717171;
+}
+
+.main__con {
+    max-width: 1184px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.column{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.facilities__con{
+
+}
+
+@media screen and (max-width:500px){
+    .main__con{
+        max-width: 400px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+
+
+    
+}
+

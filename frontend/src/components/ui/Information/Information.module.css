@@ -1,0 +1,17 @@
+.cards__con{
+    display: flex;
+    gap: 36px;
+    margin-top: 32px;
+    justify-content: center;
+}
+
+.title{
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+}
+
+.title{
+    text-align: center;
+    margin-top: 61px;
+}

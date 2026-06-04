@@ -1,0 +1,34 @@
+.btn {
+    width: 432px;
+    height: 56px;
+    background-color: #DDDDDD;
+    border-radius: 60px;
+    border: 0px;
+
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    color: #717171;
+    cursor: not-allowed;
+}
+
+.btn__ready {
+    width: 432px;
+    height: 56px;
+    background-color: #581ADB;
+    border-radius: 60px;
+    border: 0px;
+
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 16px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+@media screen and (max-width:900px) {
+    .btn {
+        width: 338px;
+
+    }
+}

@@ -1,0 +1,158 @@
+.img {
+    max-width: 320px;
+    max-height: 232px;
+}
+
+.img__con {
+    max-width: 320px;
+    max-height: 232px;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 800px;
+    border: 1px;
+    border: 1px solid #DDDDDD;
+    border-radius: 13px;
+
+}
+
+.title {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    color: #222222;
+}
+
+.category {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+    padding-top: 20px;
+}
+
+.bed {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+
+
+.bed__con {
+    display: flex;
+    gap: 33px;
+}
+
+.guest {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.guest__con {
+    display: flex;
+    gap: 13px;
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.option__category {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+    padding-top: 31px;
+}
+
+.wifi__con,
+.bath__con,
+.pool__con {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.option__category {
+    display: flex;
+    gap: 30px;
+    padding-bottom: 7px;
+}
+
+.inside__con {
+    display: flex;
+    flex-direction: column;
+}
+
+.free__container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-weight: 400;
+    font-size: 16px;
+    color: #581ADB;
+
+}
+
+
+@media screen and (max-width:500px) {
+    .main__container {
+        max-width: 500px;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        max-width: 399px;
+        max-height: 600px;
+        justify-content: center;
+    }
+
+    .inside__con{
+        max-width: 341px;
+    }
+
+    .title{
+        font-size: 18px;
+    }
+
+    .img{
+        width: 400px;
+    }
+
+    .category{
+        font-size: 14px;
+        
+    }
+
+    .bed__con{
+        gap:10px;
+        align-items: center;
+        
+    }
+
+    .guest__con{
+        gap: 10px;
+        align-items: center;
+    }
+
+    .option__category{
+        font-size: 14px;
+        gap: 10px;
+    }
+
+    .wifi__con{
+        gap: 2px;
+    }
+    
+    .free__container{
+        padding-bottom: 20px;
+    }
+
+}

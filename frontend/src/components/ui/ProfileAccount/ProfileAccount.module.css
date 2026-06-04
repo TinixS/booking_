@@ -1,0 +1,528 @@
+.you__name {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    color: #222222;
+}
+
+.title {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+    color: #581ADB;
+}
+
+.up__container {
+    padding-top: 32px;
+}
+
+.prof {
+    display: flex;
+    gap: 32px;
+}
+
+.btn__change__photo {
+    font-weight: 400;
+    font: 16px;
+    color: #717171;
+    width: 192px;
+    height: 32px;
+    padding-left: 16px;
+    padding-right: 4px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: white;
+    border: 1px solid #DDDDDD;
+    cursor: pointer;
+    border-radius: 60px;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.prof {
+    width: 800px;
+    height: 248px;
+    border: 1px solid #DDDDDD;
+    box-shadow: rgba(0, 0, 0, 0.05);
+    border-radius: 13px;
+}
+
+.prof__sec {
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+    padding-top: 26px;
+}
+
+.up__container__text {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+
+    max-width: 388px;
+    flex-wrap: wrap;
+
+    padding: 56px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    border: 1px solid #DDDDDD;
+    border-radius: 13px;
+}
+
+.up__container {
+    display: flex;
+    gap: 32px;
+}
+
+.selectContainer {
+    position: relative;
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 64px;
+    padding: 16px;
+    background: #fff;
+    font-size: 16px;
+    color: #333;
+    cursor: pointer;
+    height: 56px;
+}
+
+.selectedValue {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #717171;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.arrow {
+    transition: transform 0.3s ease;
+}
+
+.arrow.up {
+    transform: rotate(180deg);
+}
+
+.dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-top: none;
+    z-index: 10;
+    border-radius: 0 0 10px 10px;
+    overflow: hidden;
+}
+
+.option {
+    padding: 12px 16px;
+    cursor: pointer;
+}
+
+.second {
+    display: flex;
+    align-items: center;
+}
+
+.span__second {
+    padding-left: 16px;
+    width: 210px;
+}
+
+.selectContainer {
+    margin-left: 140px;
+}
+
+.ale {
+    display: flex;
+    align-items: center;
+}
+
+.ela {
+    display: flex;
+    align-items: center;
+}
+
+.ads {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 1184px;
+    border: 1px solid #DDDDDD;
+    padding: 32px 290px 88px 32px;
+    border-radius: 13px;
+
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+}
+
+.book__con {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    width: 800px;
+    height: 232px;
+    border: 1px solid #DDDDDD;
+    border-radius: 13px;
+}
+
+.img__con img {
+    max-width: 320px;
+    max-height: 232px;
+}
+
+.main__title {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    color: #717171;
+    padding-bottom: 24px;
+    padding-top: 29px;
+}
+
+.title__booking {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+}
+
+.category {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+    padding-top: 20px;
+}
+
+.bed {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.reviews__con {
+    padding-bottom: 328px;
+}
+
+.bed__con {
+    display: flex;
+    gap: 33px;
+}
+
+.guest {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.guest__con {
+    display: flex;
+    gap: 13px;
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.option__category {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+    padding-top: 31px;
+}
+
+.wifi__con,
+.bath__con,
+.pool__con {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.option__category {
+    display: flex;
+    gap: 30px;
+    padding-bottom: 7px;
+}
+
+.inside__con {
+    display: flex;
+    flex-direction: column;
+}
+
+.free__container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-weight: 400;
+    font-size: 16px;
+    color: #581ADB;
+}
+
+.span__card {
+    font-weight: 400;
+    font-size: 12px;
+    color: #717171;
+    max-width: 60px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 112px;
+    height: 88px;
+    border: 1px solid #DDDDDD;
+    border-radius: 13px;
+    display: flex;
+    flex-direction: column;
+    padding: 11px 41px 29px 41px;
+    gap: 13px;
+}
+
+.cards__right__con {
+    display: flex;
+    gap: 16px;
+}
+
+.btn__last {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    color: #581ADB;
+
+    border: 1px solid #581ADB;
+    border-radius: 13px;
+    width: 176px;
+    height: 96px;
+    cursor: pointer;
+    background-color: white;
+}
+
+.btn__con__last {
+    display: flex;
+    gap: 17px;
+}
+
+.last__con {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    position: relative;
+    top: 20px;
+}
+
+.ale__ale {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.purple__text {
+    font-weight: 400;
+    font-size: 16px;
+    color: #581ADB;
+}
+
+.gray__text {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+    padding-left: 16px;
+}
+
+.last__con__text {
+    padding-left: 2px;
+}
+
+.reviews {
+    width: 1184px;
+    height: 232px;
+    border: 1px solid #DDDDDD;
+    border-radius: 13px;
+}
+
+.text__title__reviews {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+    padding-bottom: 24px;
+    padding-top: 29px;
+}
+
+
+@media screen and (max-width: 500px) {
+    .main__con {
+        max-width: 500px;
+        margin: 0 auto;
+        padding: 0 16px;
+    }
+
+    .container {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .up__container {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .prof {
+        width: 100%;
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .ads {
+        width: 100%;
+        padding: 24px 16px 32px 16px;
+    }
+
+    .selectContainer {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .second,
+    .ale,
+    .ela {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+    }
+
+    .book__con {
+        width: 100%;
+        flex-direction: column;
+        height: auto;
+        gap: 16px;
+    }
+
+    .img__con img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .cards__right__con {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .card {
+        width: 45%;
+        padding: 11px 10px 29px 10px;
+    }
+
+    .btn__con__last {
+        flex-direction: column;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .btn__last {
+        width: 100%;
+        height: 56px;
+        font-size: 16px;
+    }
+
+    .ale__ale {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .reviews {
+        width: 100%;
+    }
+
+    .title__booking {
+        font-size: 16px;
+    }
+
+    .category {
+        font-size: 14px;
+    }
+
+    .bed__con {
+        gap: 5px;
+        align-items: center;
+
+    }
+
+    .guest__con {
+        gap: 5px;
+        align-items: center;
+    }
+
+    .img__con img {
+        width: 350px;
+    }
+
+    .option__category {
+        font-size: 13px;
+        gap: 10px;
+    }
+
+    .free__container {
+        padding-bottom: 30px;
+    }
+
+    .btn__last {
+        width: 150px;
+        height: 96px;
+    }
+
+    .btn__con__last {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding-left: 20px;
+    }
+
+    .prof {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 16px;
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .prof img {
+        max-width: 100px;
+        height: auto;
+        flex-shrink: 0;
+    }
+
+    .prof__sec {
+        flex-direction: column;
+        display: flex;
+        gap: 8px;
+        justify-content: flex-start;
+        align-items: flex-start;
+        padding-top: 8px;
+    }
+
+    .btn__change__photo {
+        font-size: 14px;
+        height: 32px;
+        padding: 0 12px;
+        max-width: none;
+        max-height: none;
+        gap: 8px;
+    }
+
+    .btn__change__photo img {
+        width: 20px;
+        height: 20px;
+    }
+}

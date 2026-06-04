@@ -1,0 +1,59 @@
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.inputWrapper {
+    position: relative;
+    display: inline-block;
+    width: fit-content;
+}
+
+.input {
+    width: 432px;
+    height: 56px;
+    border: 1px solid #DDDDDD;
+    border-radius: 64px;
+    padding-left: 24px;
+    padding-right: 80px;
+    padding-top: 22px;
+    padding-bottom: 22px;
+    font-weight: 400;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+.input::placeholder {
+    color: #717171;
+}
+
+.counterInside {
+    position: absolute;
+    top: 30%;
+    right: 20px;
+    transform: translateY(-50%);
+    font-size: 12px;
+    color: #DDDDDD;
+    pointer-events: none;
+}
+
+.limitReached {
+    color: red;
+}
+
+@media screen and (max-width:900px) {
+    .input {
+        width: 338px;
+        height: 56px;
+        border: 1px solid #DDDDDD;
+        border-radius: 64px;
+        padding-left: 24px;
+        padding-right: 80px;
+        padding-top: 22px;
+        padding-bottom: 22px;
+        font-weight: 400;
+        font-size: 16px;
+        box-sizing: border-box;
+    }
+}

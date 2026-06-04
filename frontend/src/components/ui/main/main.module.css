@@ -1,0 +1,278 @@
+.header__main__container {
+    background-image: url('/background.png');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 220px;
+    margin-top: 24px;
+}
+
+.cards__container {
+    display: flex;
+    gap: 56px;
+    justify-content: center;
+    margin-top: 28px;
+}
+
+.card__two {
+    margin-left: 20px;
+}
+
+.container {
+    max-width: 1284px;
+    margin: 0 auto;
+}
+
+.reviews__logo__text {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+}
+
+.reviews__cards__container {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 16px;
+    padding-bottom: 10px;
+}
+
+.reviews__container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 66px;
+}
+
+.second__cards {
+    display: flex;
+    gap: 84px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 72px;
+}
+
+.second__cards__logo__text {
+    font-weight: 400;
+    font-size: 16px;
+    margin-top: 60px;
+    color: #717171;
+}
+
+.second__cards__logo__text {
+    align-items: center;
+}
+
+.second__cards__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.regular__title {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+    align-items: center;
+    justify-content: center;
+}
+
+.regular__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.main__regular {
+    font-weight: 400;
+    font-size: 16px;
+    color: #222222;
+}
+
+.text__container {
+    max-width: 824px;
+    flex-wrap: wrap;
+}
+
+.main__regular {
+    display: flex;
+    gap: 64px;
+    align-items: center;
+}
+
+.text__regular__second {
+    margin-top: 30px;
+}
+
+.regular__container {
+    margin-top: 101px;
+}
+
+.purple__btn {
+    font-weight: 700;
+    font-size: 16px;
+    color: #FFFFFF;
+
+    background-color: #581ADB;
+    border: 0px;
+    cursor: pointer;
+    border-radius: 60px;
+    box-shadow:
+        0 0 43px rgba(88, 26, 219, 0.37),
+        0 0 10px rgba(88, 26, 219, 0.35);
+
+    width: 256px;
+    height: 64px;
+}
+
+.last__container {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 64px;
+}
+
+.palka {
+    height: 1px;
+    background-color: #ccc;
+    width: 100%;
+    margin: 16px 0;
+}
+
+
+.hotel__container {
+    max-width: 1184px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 64px;
+}
+
+.hotel__cards__container {
+    display: flex;
+    justify-content: center;
+}
+
+.choice__panel {
+    position: relative;
+    bottom: 35px;
+}
+
+.mobile {
+    display: none;
+}
+
+.reviews__mobile {
+    display: none;
+}
+
+
+@media screen and (max-width:500px) {
+    .main__container {
+        max-width: 500px;
+    }
+
+    .header__main__container {
+        background-image: url('/background.png');
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        height: 112px;
+        margin-top: 24px;
+    }
+
+    .cards__container {
+        gap: 36px;
+    }
+
+    .hotel__cards__container {
+        max-width: 1184px;
+        flex-wrap: wrap;
+    }
+
+    .desktop {
+        display: none;
+    }
+
+    .mobile {
+        display: block;
+
+    }
+
+    .mobile .hotel__container {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        -webkit-overflow-scrolling: touch;
+        gap: 16px;
+        padding-bottom: 10px;
+    }
+
+    .mobile .hotel__cards {
+        flex: 0 0 auto;
+        width: 260px;
+        scroll-snap-align: start;
+    }
+
+    .hotel__cards {
+        padding-left: 40px;
+    }
+
+    .reviews__desktop {
+        display: none;
+
+    }
+
+    .reviews__mobile {
+        display: block;
+    }
+
+
+    .reviews__cards__container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .reviews__logo__text {
+        padding-bottom: 32px;
+        padding-right: 20px;
+    }
+
+    .second__cards__container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .second__cards{
+        max-width: 500px;
+        flex-wrap: wrap;
+    }
+    
+    .second__cards__container__mob{
+        display: none;
+    }
+
+    .main__regular{
+        display: flex;
+        flex-direction: column;
+        max-width: 398px;
+
+    }
+    
+    .text__container{
+        padding: 32px 32px;
+    }
+
+
+}

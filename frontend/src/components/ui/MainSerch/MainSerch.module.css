@@ -1,0 +1,189 @@
+.background {
+    background-image: url('/background2.png');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 220px;
+    margin-top: 24px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-bottom: 243px;
+}
+
+
+.panel {
+    position: relative;
+    bottom: 35px;
+}
+
+.cards__container {
+    display: flex;
+    gap: 110px;
+    margin-top: 28px;
+    justify-content: center;
+    position: relative;
+    right: 35px;
+}
+
+.pustoy {
+    max-width: 250px;
+    height: 40px;
+    font-weight: 400;
+    font-size: px;
+    color: #EE0039;
+
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    border: 1px solid #DDDDDD;
+    border-radius: 30px;
+    padding-left: 24px;
+    padding-right: 10px;
+
+    cursor: pointer;
+}
+
+.left__side__container {
+    max-width: 272px;
+    display: flex;
+    flex-direction: column;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+.container__two__block {
+    display: flex;
+    margin-top: 61px;
+
+}
+
+.pustoy__con {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    max-width: 350px;
+}
+
+.left__side__container {
+    position: relative;
+    right: 10px;
+}
+
+.right__side__container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.moibile__left__side {
+    display: none;
+}
+
+.mobile__left__side {
+    display: none;
+}
+
+@media screen and (max-width: 500px) {
+    .background {
+        background-image: url('/background2.png');
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+        height: 112px;
+        margin-top: 24px;
+    }
+
+    .mobile__left__side {
+        display: block;
+    }
+
+    .desktop__left__side {
+        display: none;
+    }
+
+    .cards__container {
+        gap: 30px;
+    }
+
+    .moibile__left__side {
+        display: block;
+    }
+
+    .left__side__container img {
+        max-width: 24px;
+        max-height: 24px;
+    }
+
+    .mobile__settings {
+        width: 189px;
+        height: 40px;
+
+        font-weight: 400;
+        font-size: 16px;
+        color: #717171;
+
+        border: 1px solid #DDDDDD;
+        border-radius: 30px;
+        padding-top: 8px;
+        padding-left: 20px;
+        cursor: pointer;
+    }
+
+    .left__side__container {
+        display: flex;
+    }
+
+    .img__mobile {
+        position: absolute;
+        top: 8px;
+        left: 175px;
+        cursor: pointer;
+    }
+
+    .mobile__left__side {
+        position: relative;
+        overflow-x: hidden;
+    }
+
+    .container__two__block {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .pustoy {
+        width: 120px;
+        font-size: 12px;
+        margin-right: 20px;
+    }
+
+    .right__side__container {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .container__two__block {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .pustoy__con {
+        display: flex;
+        flex-direction: row;
+        max-width: 100%;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+
+    .cards__container {
+        margin-left: 50px;
+    }
+
+}

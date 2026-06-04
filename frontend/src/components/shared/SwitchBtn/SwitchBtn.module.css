@@ -1,0 +1,54 @@
+.btn__off,
+.btn__on {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 5px 4px 5px 8px;
+    border-radius: 60px;
+    cursor: pointer;
+    font-weight: 400;
+    font-size: 16px;
+    color: #222222;
+    background-color: white;
+}
+
+.btn__off {
+    border: 1px solid #DDDDDD;
+}
+
+.btn__on {
+    border: 1px solid #581ADB;
+}
+
+.icon {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    border-radius: 50%;
+}
+
+.btn__off .icon {
+    background-color: #717171;
+}
+
+.btn__on .icon {
+    background-color: #581ADB;
+}
+
+.icon :global(svg) {
+    width: 24px;
+    height: 24px;
+    color: white;
+}
+
+
+@media screen and(max-width:500px) {
+    span {
+        font-size: 12px;
+    }
+
+
+}

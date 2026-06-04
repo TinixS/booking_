@@ -1,0 +1,4 @@
+[credential "http://193.233.113.7:9999"]
+    useHttpPath = true
+    allowUnsafeProtocols = true
+    GCM_ALLOW_UNENCRYPTED_HTTP=true git clone http://193.233.113.7:9999

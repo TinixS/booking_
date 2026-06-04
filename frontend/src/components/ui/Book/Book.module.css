@@ -1,0 +1,158 @@
+.main__title {
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    color: #717171;
+    padding-bottom: 24px;
+    padding-top: 29px;
+}
+
+.title__booking {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+
+}
+
+.category {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+    padding-top: 20px;
+}
+
+.bed {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.reviews__con {
+    padding-bottom: 328px;
+}
+
+
+
+
+.bed__con {
+    display: flex;
+    gap: 33px;
+}
+
+.guest {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.guest__con {
+    display: flex;
+    gap: 13px;
+}
+
+.category {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.option__category {
+    font-weight: 400;
+    font-size: 16px;
+    color: #717171;
+    padding-top: 31px;
+}
+
+.wifi__con,
+.bath__con,
+.pool__con {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.option__category {
+    display: flex;
+    gap: 30px;
+    padding-bottom: 7px;
+}
+
+.book__con {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.free__container {
+    padding-top: 20px;
+
+
+    font-weight: 400;
+    font-size: 16px;
+    color: #581ADB;
+
+}
+
+.img__con img {
+    max-width: 320px;
+    max-height: 232px;
+}
+
+.btn__purple {
+    border-radius: 100px;
+    width: 146px;
+    height: 52px;
+    border: 0px;
+    background-color: #581ADB;
+    color: #FFFFFF;
+
+    font-size: 16px;
+    font-weight: 700;
+    font-style: Bold;
+    cursor: pointer;
+}
+
+.btn__purple__white {
+    border-radius: 100px;
+    width: 146px;
+    height: 52px;
+    border: 1px solid #581ADB;
+    background-color: #FFFFFF;
+    color: #581ADB;
+
+    font-size: 16px;
+    font-weight: 700;
+    font-style: Bold;
+    cursor: pointer;
+
+}
+
+.krasnay__cena {
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 20px;
+    color: #581ADB;
+}
+
+.btns__con {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-left: 300px;
+    padding-bottom: 30px;
+}
+
+@media screen and (max-width:500px) {
+    .book__con {
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+    }
+
+    .btns__con {
+        position: relative;
+        right: 150px;
+    }
+}
